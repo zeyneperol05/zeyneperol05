@@ -14,11 +14,11 @@ I’m now bringing those two experiences together in web development. I use AI c
 
 ## [Lyrics to Haiku](https://github.com/zeyneperol05/lyrics-to-haiku)
 
-How much of a song can you keep in three lines? This web app turns lyrics into a haiku and lets you read the original-language poem alongside an English version.
+How much of a song can you keep in three lines? In the [interactive demo](https://zeyneperol05.github.io/lyrics-to-haiku/), play **Last Train** and switch between English and Turkish. The browser synthesizes the melody, so you can explore the samples without an API key.
 
-I built the interface in JavaScript and kept the API key on a Node.js and Express server. You can try the sample without a key. The server tests cover cases like missing credentials, invalid input and a failed request to the AI provider.
+The TypeScript app also supports live song searches locally. A Node.js and Express server keeps the OpenAI key out of the browser. GitHub Actions runs API tests and checks the interface at three screen widths before publishing the demo.
 
-[Try the sample locally](https://github.com/zeyneperol05/lyrics-to-haiku#try-it-without-a-key) · [Read the tests](https://github.com/zeyneperol05/lyrics-to-haiku/blob/main/lyrics-haiku-server/server.test.js)
+[Explore the code](https://github.com/zeyneperol05/lyrics-to-haiku) · [Read the browser tests](https://github.com/zeyneperol05/lyrics-to-haiku/blob/main/lyrics-haiku-server/tests/demo.spec.ts)
 
 ## Research and robotics
 
