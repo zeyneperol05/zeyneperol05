@@ -12,13 +12,21 @@ I like following a problem from the first conversation with a user to the code t
 
 I’m now bringing those two experiences together in web development. I use AI coding tools to explore implementation options, then check the assumptions behind the code. A question I like to ask is *what happens when the user does something we didn’t expect?*
 
-## [Lyrics to Haiku](https://github.com/zeyneperol05/lyrics-to-haiku)
+## Lyrics to Haiku
 
-How much of a song can you keep in three lines? In the [interactive demo](https://zeyneperol05.github.io/lyrics-to-haiku/), play **Last Train** and switch between English and Turkish. The browser synthesizes the melody, so you can explore the samples without an API key.
+How much of a song can you keep in three lines? Explore both versions of the project.
+
+### [01 · Original JavaScript prototype](https://github.com/zeyneperol05/lyrics-to-haiku-original)
+
+I started with a two-page design for searching songs and pairing an audio preview with a poem. This archive preserves the early interface, sample response and first Express prompt.
+
+### [02 · TypeScript web app](https://github.com/zeyneperol05/lyrics-to-haiku)
+
+[**Play the live demo**](https://zeyneperol05.github.io/lyrics-to-haiku/) · [Read the browser tests](https://github.com/zeyneperol05/lyrics-to-haiku/blob/main/lyrics-haiku-server/tests/demo.spec.ts)
+
+Play **Last Train** and switch between English and Turkish. The browser synthesizes the melody, so you can explore the samples without an API key.
 
 The TypeScript app also supports live song searches locally. A Node.js and Express server keeps the OpenAI key out of the browser. GitHub Actions runs API tests and checks the interface at three screen widths before publishing the demo.
-
-[Explore the code](https://github.com/zeyneperol05/lyrics-to-haiku) · [Read the browser tests](https://github.com/zeyneperol05/lyrics-to-haiku/blob/main/lyrics-haiku-server/tests/demo.spec.ts)
 
 ## Research and robotics
 
